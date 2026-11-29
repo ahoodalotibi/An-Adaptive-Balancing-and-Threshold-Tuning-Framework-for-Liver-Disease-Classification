@@ -1,0 +1,16 @@
+Clinical EDA Interpretation Summary
+==================================================
+Dataset size: 583 samples.
+Class distribution: Liver=416, Non-Liver=167, imbalance ratio=2.49:1.
+Missing values are limited, with the highest missing feature being Albumin_Globulin_Ratio (4 missing).
+Highly skewed features: ['AST', 'ALT', 'Total_Bilirubin', 'Alkaline_Phosphotase', 'Direct_Bilirubin']. This supports the need for robust preprocessing or outlier handling.
+Features with the highest number of IQR outliers: ['Total_Bilirubin', 'Direct_Bilirubin', 'ALT']. Extreme laboratory values are expected in medical datasets and should be handled carefully.
+Top class-separating features based on effect size/distribution tests: ['AST', 'Total_Bilirubin', 'Direct_Bilirubin', 'ALT', 'Alkaline_Phosphotase'].
+Highly correlated feature pairs suggest potential multicollinearity:
+  - Total_Bilirubin vs Direct_Bilirubin: Spearman=0.959
+  - Total_Proteins vs Albumin: Spearman=0.779
+  - ALT vs AST: Spearman=0.774
+  - Albumin vs Albumin_Globulin_Ratio: Spearman=0.754
+  - Total_Bilirubin vs AST: Spearman=0.509
+The PCA and pairplot visualizations show that liver and non-liver classes are not perfectly separable, indicating class overlap. This supports using overlap-aware feature selection and adaptive thresholding.
+The EDA supports the proposed framework design: robust preprocessing, clinically meaningful feature engineering, multi-view feature selection, and adaptive balancing/threshold optimization.

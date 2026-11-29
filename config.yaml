@@ -1,0 +1,51 @@
+# Application behaviour. Paths and secrets live in .env (see .env.example).
+
+app:
+  title: "Liver Disease Screening – Decision Support"
+  disclaimer: "Proof-of-concept decision-support prototype, not a clinically validated diagnostic system."
+  session_timeout_minutes: 30
+
+models:
+  # Built-in model exported from the research notebooks by export_model.py.
+  builtin_dir: models/ilpd_v1
+
+risk_display:
+  # By default the risk level comes only from the active model's own threshold,
+  # exactly as in notebook 04:  score < threshold -> "Low risk", score >= threshold -> "High risk".
+  # Additional bands are NOT invented by the app. If clinically agreed bands are needed,
+  # list them here (they must cover 0..1 without gaps), e.g.
+  #   extra_bands:
+  #     - {label: "Low risk",      lower: 0.00, upper: <a>}
+  #     - {label: "Moderate risk", lower: <a>,  upper: <b>}
+  #     - {label: "High risk",     lower: <b>,  upper: 1.00}
+  extra_bands: []
+
+# Settings of the 5C-HFS + ABTT framework used by the hospital interface.
+# Defaults are the values in notebooks 02 and 03. Do not change them unless you
+# intend to change the method.
+framework:
+  random_state: 42
+  test_size: 0.20            # notebook 02: sealed test split
+  val_size: 0.30             # notebook 02: validation split of the remaining data
+  cv_folds: 10
+  n_trials_rf: 25            # notebook 02: Optuna trials per balancing method (ABTT)
+  n_trials_models: 40        # notebook 03: Optuna trials per model
+  min_features: 4
+  max_features: 6
+  n_boot: 80                 # notebook 02: bootstrap stability rounds
+  candidate_pool_size: 12
+  high_recall_targets: [0.90, 0.88, 0.85, 0.83, 0.80]
+  min_specificity: 0.40
+  deploy_model: CatBoost     # notebook 03 exports CatBoost to the interface
+  shap_background_size: 100  # notebook 03 SHAP background
+  # Technical minimum so that every split and CV fold contains both classes.
+  # This is not a clinical rule.
+  min_samples_per_class: 50
+  # "Quick test run": the same pipeline with far fewer trials/folds. Only for checking
+  # that a dataset and the app work end to end. Such models are labelled QUICK TEST and
+  # cannot be activated for doctors.
+  quick_mode:
+    cv_folds: 3
+    n_trials_rf: 2
+    n_trials_models: 2
+    n_boot: 10

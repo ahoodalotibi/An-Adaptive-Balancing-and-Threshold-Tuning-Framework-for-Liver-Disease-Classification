@@ -1,0 +1,2 @@
+Final_Model,Balancing_Method,Threshold,Threshold_Rule,Selected_Features,Num_Selected_Features,Accuracy,Recall,Specificity,Precision,F1,GMean,MCC,ROC_AUC,PR_AUC,TN,FP,FN,TP
+CatBoost,SMOTE,0.30000000000000004,"Recall≥0.83, Specificity≥0.40","['Liver_Stress_Score', 'Alkaline_Phosphotase', 'ALT', 'Age', 'Bilirubin_Ratio']",5,0.7948717948717948,0.9156626505913775,0.49999999998529415,0.8172043010752689,0.8636363636363636,0.6766323412919479,0.4673824623470586,0.7856130403968816,0.8811351121757166,17,17,7,76

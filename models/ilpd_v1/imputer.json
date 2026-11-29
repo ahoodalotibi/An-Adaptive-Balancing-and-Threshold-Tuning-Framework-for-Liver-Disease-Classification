@@ -1,0 +1,7 @@
+{
+  "strategy": "median",
+  "note": "Notebook 02 fills missing values with the median of the whole ILPD dataset before the split (only Albumin_Globulin_Ratio had missing values; it is not a model feature). The app requires all model inputs, so imputation never affects a prediction.",
+  "medians": {
+    "Albumin_Globulin_Ratio": 0.93
+  }
+}

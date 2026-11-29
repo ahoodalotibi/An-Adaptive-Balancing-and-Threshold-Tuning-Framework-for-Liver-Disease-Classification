@@ -1,0 +1,18 @@
+{
+    "final_model": "CatBoost",
+    "threshold": 0.30000000000000004,
+    "selected_features": [
+        "Liver_Stress_Score",
+        "Alkaline_Phosphotase",
+        "ALT",
+        "Age",
+        "Bilirubin_Ratio"
+    ],
+    "balancing_method": "SMOTE",
+    "threshold_rule": "Recall≥0.83, Specificity≥0.40",
+    "interface_input_note": "The interface must compute the same engineered selected features before prediction.",
+    "positive_class": "Liver",
+    "negative_class": "Non-Liver",
+    "risk_probability_name": "Liver_Risk_Probability",
+    "shap_status": "saved_tree_explainer"
+}

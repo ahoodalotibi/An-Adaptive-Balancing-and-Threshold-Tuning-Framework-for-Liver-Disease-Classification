@@ -1,0 +1,6 @@
+Item,Value
+Number of samples,583
+Number of original columns,11
+Number of numeric clinical features,9
+Target positive class,Liver disease
+Target negative class,Non-liver / healthy

@@ -1,0 +1,9 @@
+Model,CV_Objective,Best_Params
+Logistic,0.5421796024639123,"{'C': 35.34368016516625, 'class_weight': 'balanced'}"
+Random_Forest,0.6226225364238809,"{'n_estimators': 527, 'max_depth': 17, 'min_samples_split': 9, 'min_samples_leaf': 4, 'max_features': 'sqrt'}"
+XGBoost,0.6274512690352455,"{'n_estimators': 422, 'learning_rate': 0.04383363556610885, 'max_depth': 8, 'min_child_weight': 3.4723290916885765, 'subsample': 0.76798031957461, 'colsample_bytree': 0.6850521451721231, 'gamma': 0.5689275976917714, 'reg_alpha': 0.04262047598601134, 'reg_lambda': 0.0001153263993745542}"
+LightGBM,0.6336651061528156,"{'n_estimators': 454, 'learning_rate': 0.01911598057942603, 'max_depth': 6, 'num_leaves': 16, 'min_child_samples': 27, 'subsample': 0.6941593507432444, 'colsample_bytree': 0.9539029833245665, 'reg_alpha': 0.2365005063317685, 'reg_lambda': 0.0001319726682105154}"
+CatBoost,0.5833204431586666,"{'iterations': 287, 'learning_rate': 0.09000722656162546, 'depth': 5, 'l2_leaf_reg': 10.774651858627722, 'random_strength': 3.93644614098102}"
+Hard_Voting,,Built from tuned base models / fixed ensemble configuration
+Stacking,,Built from tuned base models / fixed ensemble configuration
+Bagging,,Built from tuned base models / fixed ensemble configuration

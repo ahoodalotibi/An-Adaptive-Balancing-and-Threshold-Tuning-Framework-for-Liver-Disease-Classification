@@ -1,0 +1,10 @@
+Feature,Skewness,Category
+AST,10.54617721691247,Highly skewed
+ALT,6.549191929444977,Highly skewed
+Total_Bilirubin,4.90747399372197,Highly skewed
+Alkaline_Phosphotase,3.7651063973073766,Highly skewed
+Direct_Bilirubin,3.21240286208773,Highly skewed
+Albumin_Globulin_Ratio,0.9922994479668144,Moderately skewed
+Age,-0.029385312710346265,Approximately symmetric
+Albumin,-0.04368472854683253,Approximately symmetric
+Total_Proteins,-0.28567218643573844,Approximately symmetric

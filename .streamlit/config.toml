@@ -1,0 +1,13 @@
+[client]
+# Hide Streamlit's developer menu / "Deploy" button from clinicians.
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Uploads of hospital datasets (MB).
+maxUploadSize = 200
+
+[theme]
+base = "light"

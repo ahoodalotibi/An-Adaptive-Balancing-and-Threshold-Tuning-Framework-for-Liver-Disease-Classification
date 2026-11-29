@@ -1,0 +1,5 @@
+Class,Count,Stage
+Non-Liver,93,Before Balancing
+Liver,233,Before Balancing
+Non-Liver,233,After SMOTE
+Liver,233,After SMOTE

@@ -1,0 +1,27 @@
+{
+    "selected_features": [
+        "Liver_Stress_Score",
+        "Alkaline_Phosphotase",
+        "ALT",
+        "Age",
+        "Bilirubin_Ratio"
+    ],
+    "num_selected_features": 5,
+    "required_original_inputs": [
+        "ALT",
+        "AST",
+        "Age",
+        "Albumin",
+        "Alkaline_Phosphotase",
+        "Direct_Bilirubin",
+        "Total_Bilirubin"
+    ],
+    "required_tests": 7,
+    "final_subset_rule": "Clinical screening constraint applied",
+    "cv_profile": {
+        "recall": 0.8847826086576361,
+        "specificity": 0.5033333332781852,
+        "mcc": 0.46250642660511937,
+        "gmean": 0.6274428718967735
+    }
+}

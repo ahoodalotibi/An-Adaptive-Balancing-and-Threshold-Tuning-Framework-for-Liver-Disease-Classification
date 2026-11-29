@@ -1,0 +1,2 @@
+Dataset,Model,Balancing_Method,Threshold,Threshold_Rule,Num_Selected_Features,Selected_Features,Accuracy,Recall,Specificity,Precision,F1,GMean,MCC,ROC_AUC,PR_AUC,TN,FP,FN,TP
+Kaggle_LPD_Internal_Test,CatBoost,NONE,0.5300000000000001,"Recall≥0.90, Specificity≥0.40",5,"['De_Ritis_Ratio', 'Liver_Stress_Score', 'ALT', 'Albumin_Globulin_Ratio', 'Total_Bilirubin']",0.991995868835528,0.9949312092682857,0.9846984698460984,0.9938517179023508,0.9943911706169712,0.9898016161679113,0.9804226880084947,0.997251010401547,0.9984004315897801,1094,17,14,2748

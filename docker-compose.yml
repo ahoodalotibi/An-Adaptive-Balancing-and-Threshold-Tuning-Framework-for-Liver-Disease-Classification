@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    image: liver-screening-app:latest
+    env_file: .env
+    environment:
+      # Inside the container these paths live on the mounted volume below.
+      DATABASE_PATH: /app/data/liver_app.db
+      MODEL_STORE_DIR: /app/data/models
+      UPLOAD_DIR: /app/data/uploads
+    ports:
+      - "8501:8501"
+    volumes:
+      - app-data:/app/data      # database, uploaded datasets, hospital-trained models
+    restart: unless-stopped
+
+volumes:
+  app-data:

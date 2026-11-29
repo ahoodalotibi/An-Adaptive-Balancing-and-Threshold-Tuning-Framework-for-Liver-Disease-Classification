@@ -1,0 +1,36 @@
+{
+    "Dataset": "Kaggle_LPD_Large",
+    "Final_Classifier": "CatBoost",
+    "Original_Train_Rows": 30691,
+    "Cleaned_Train_Rows": 19364,
+    "Unlabeled_Test_Rows": 2110,
+    "Selected_Features": [
+        "De_Ritis_Ratio",
+        "Liver_Stress_Score",
+        "ALT",
+        "Albumin_Globulin_Ratio",
+        "Total_Bilirubin"
+    ],
+    "Num_Selected_Features": 5,
+    "Required_Original_Inputs": [
+        "ALT",
+        "AST",
+        "Albumin",
+        "Albumin_Globulin_Ratio",
+        "Total_Bilirubin"
+    ],
+    "ABCT_Selected_Method": "NONE",
+    "Threshold": 0.5300000000000001,
+    "Threshold_Rule": "Recall\u22650.90, Specificity\u22650.40",
+    "Internal_Accuracy": 0.991995868835528,
+    "Internal_Recall": 0.9949312092682857,
+    "Internal_Specificity": 0.9846984698460984,
+    "Internal_F1": 0.9943911706169712,
+    "Internal_MCC": 0.9804226880084947,
+    "Internal_ROC_AUC": 0.997251010401547,
+    "Internal_PR_AUC": 0.9984004315897801,
+    "TN": 1094,
+    "FP": 17,
+    "FN": 14,
+    "TP": 2748
+}
